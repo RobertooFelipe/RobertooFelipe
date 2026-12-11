@@ -19,7 +19,7 @@ I'm a **Full-Stack Software Engineer** based in Brazil with **5 years of experie
     
    
 
-I'm open to remote full-stack roles with international teams. Reach out on [LinkedIn](https://www.linkedin.com/in/robertoofelipe/) or visit my [portfolio](https://robertofelipe.me/).
+I'm open to remote full-stack roles with international teams. Reach out on [LinkedIn](https://www.linkedin.com/in/robertoofelipe/).
 
 
 
